@@ -1,6 +1,6 @@
 # Miles
 
-![](./public/screenshot.png)
+![](./public/voice-mode.png)
 
 A voice harness that runs on your machine with multiple `tts`, `stt` & `llm` providers to choose from. You talk to it and it talks back. it can handle subagents, multiple tool calling, calling subagents in parallel while you keep chatting with it.
 
@@ -15,6 +15,17 @@ Miles can get more tools, mcps & subagents through plugins. Miles is shipped wit
 - **Alerts:** A full inbox system from where Miles can read alerts that plugins sent.
 - **Confirmations:** Miles ask for your permission before doing risky actions.
 - **Desktop app:** an Electron window that tells you everything that is going on.
+
+## Modes
+
+Two modes are available, **Chat Mode** and **Voice Mode**
+
+- **Voice Mode:** normal and default mode, you talk and it talks back.
+![](./public/voice-mode.png)
+
+
+- **Chat Mode:** chat interface, you type and it talks back and you see all the conversation.
+![](./public/chat-mode.png)
 
 ## Installation
 
